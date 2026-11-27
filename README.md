@@ -1,3 +1,16 @@
+> **⚠ 本仓库已归档（read-only）。**
+> **This repository is archived (read-only).**
+>
+> 1.0 起由 **Summerwave** 承接：<https://github.com/SummerwaveOrg/Summerwave>
+>
+> **暂无对应仓 / No successor yet.**
+> 1.0 **仍在读取本仓**（`SUMMERWAVE_PYTHON_DOMAIN` 的默认值指向这里）的自带 CPython。
+> 归档只是冻结内容，不影响安装；将来换版本时需要先建 `SummerwaveOrg/Python`。
+>
+> 归档不影响历史内容：代码、raw 文件、Release 资产与 Pages 站点仍可访问。
+> Archiving keeps everything readable: code, raw files, release assets and the Pages site.
+
+
 # MacWaveOrg/Python
 
 MacWave 自带的 CPython。客户端只读这一个仓库，地址由 `MACWAVE_PYTHON_DOMAIN` 决定，
